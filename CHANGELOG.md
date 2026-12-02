@@ -4,6 +4,10 @@ All notable changes to **Hidden Bonus** are documented in this file.
 
 ---
 
+## [1.1.7] - 2026-12-02
+### Fixed
+- Fixed the release package: the 1.1.6 zip stored its paths with backslashes, so updaters on macOS and Linux could unpack the files loose into the AddOns folder and the addon would not load. Same code as the previous version.
+
 ## [1.1.6] - 2026-12-02
 ### Changed
 - Updated addon interface metadata to Retail 12.1.7 (`## Interface: 120107`). Checked the APIs, events and enums the addon uses against the 12.1.7 client; none were removed or changed. No behavior changes.
